@@ -1,0 +1,41 @@
+[data-testid="stHeader"]{background:transparent;height:0}
+[data-testid="stMainBlockContainer"]{max-width:1320px;padding:1.6rem 3.25rem 4rem}
+[data-testid="stAppViewContainer"] {background:radial-gradient(ellipse at 94% 5%,#ffdf9b80,transparent 40%),radial-gradient(ellipse at 2% 42%,#ffcf8e50,transparent 41%),#fff9ee}
+[data-testid="stVerticalBlock"]{gap:1rem}
+.logo{display:flex;align-items:center;gap:12px;font-size:27px;font-weight:760;letter-spacing:-1.25px;white-space:nowrap}
+.fruit{position:relative;width:37px;height:32px;background:linear-gradient(140deg,#ffb61b,#ff6611);border-radius:50% 50% 55% 55%;margin-top:6px;transform:rotate(-8deg)}
+.fruit:before{content:"";position:absolute;width:18px;height:10px;background:#317d63;top:-8px;left:17px;border-radius:100% 0 100% 0}
+.fruit:after{content:"";position:absolute;right:-3px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff8ea}
+.version{color:#b34513;background:#ffe0bc;font-size:12px;letter-spacing:0;padding:4px 9px;border-radius:16px}
+.st-key-nav button{border:0!important;background:none!important;border-radius:12px!important;color:#66594d!important}
+.st-key-nav button[aria-checked="true"]{color:#a63b0e!important;background:#ffdfb8!important}
+.st-key-nav p{font-weight:600;font-size:14px}
+.rule{height:1px;background:#ead7bd;margin:4px 0 6px}
+.screen-title{font-size:35px;font-weight:720;letter-spacing:-1.25px;line-height:1.15}
+.source{display:flex;gap:10px;align-items:center;font-size:13px;color:#726353;margin-top:10px;flex-wrap:wrap}
+.tag{font-size:12px;border-radius:20px;color:#8e430e;background:#ffe6b1;padding:4px 10px;font-weight:600}
+.tag.green{color:#186248;background:#d8f2e2}
+.card,.st-key-chart,.st-key-prep,.st-key-tips,.st-key-student,.st-key-sim,.st-key-hist,.st-key-metrics{background:rgba(255,255,255,.78);border:1px solid #fff;box-shadow:0 5px 25px #62280008,0 0 0 1px #a3611a0c;border-radius:21px;padding:21px 23px;backdrop-filter:blur(12px)}
+.card{min-height:151px;position:relative;overflow:hidden}
+.card.orange{background:linear-gradient(120deg,#ffb94a,#ff983d);border:1px solid #ffc27d;color:#422006}
+.card.orange:after{content:"";position:absolute;right:-20px;bottom:-68px;width:122px;height:122px;border-radius:50%;border:20px solid #ffffff26;box-shadow:0 0 0 17px #fff1}
+.card-head{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:550;gap:5px}
+.mark{display:grid;place-items:center;color:#b44a0e;background:#ffead0;font-size:19px;width:32px;height:32px;border-radius:11px;font-weight:650}
+.orange .mark{background:#ffffff6b;color:#703600}
+.value{font-size:34px;letter-spacing:-1px;font-weight:700;margin:5px 0 0;line-height:1.38;overflow-wrap:anywhere}
+.small{font-size:13px;color:#796858;line-height:1.45}
+.orange .small{color:#663409}
+.between{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.title{font-size:20px;letter-spacing:-.55px;font-weight:670;line-height:1.35}
+.title+.small{margin-top:4px}
+.track{height:6px;border-radius:10px;overflow:hidden;background:#f4ebdf;margin-top:7px}
+.track div{height:100%;background:linear-gradient(90deg,#ff882c,#ffba4f);border-radius:10px}
+.dish{font-size:14px;font-weight:540;line-height:1.35;overflow-wrap:anywhere}
+.dish+.dish{margin-top:15px}
+.dish b{font-variant-numeric:tabular-nums}
+.legend{display:flex;gap:17px;font-size:13px;color:#715c49}
+.legend i{display:inline-block;margin-right:5px;width:9px;height:9px;border-radius:50%}
+.tip{display:flex;align-items:flex-start;line-height:1.55;gap:11px;font-size:14px;overflow-wrap:anywhere}
+.tip b{display:inline-grid;place-items:center;flex-shrink:0;height:24px;width:24px;color:#ab480f;background:#ffeed0;border-radius:50%;font-size:12px}
+@media(max-width:1050px){[data-testid="stMainBlockContainer"]{padding:1.25rem}.st-key-nav p{font-size:12px}.logo{font-size:21px;gap:7px}.card,.st-key-chart,.st-key-prep{padding:15px}.card-head{font-size:13px}.mark{display:none}.screen-title{font-size:30px}}
+@media(max-width:750px){[data-testid="stMainBlockContainer"]{padding:1.5rem 1rem}.mark{display:grid}.card{min-height:0}.screen-title{font-size:29px}.logo{font-size:26px}.value{font-size:30px}}

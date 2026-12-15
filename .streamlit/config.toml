@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#c64b0f"
+backgroundColor = "#fff9ed"
+secondaryBackgroundColor = "#fffdf8"
+textColor = "#30251d"
+borderColor = "#ecddc8"
+font = "sans serif"
+
+[server]
+address = "127.0.0.1"
+maxUploadSize = 3
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
